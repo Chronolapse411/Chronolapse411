@@ -7,52 +7,53 @@
 
 #### :round_pushpin: Washington, D.C. &nbsp;|&nbsp; :green_circle: **Founder & Systems Engineer — Delgado Creative Enterprises LLC d/b/a [DelgadoLogic](https://delgadologic.tech)**
 
-> Systems Engineer building **native Windows 10/11 software**, **privacy-hardened AI browsing**, and **local MCP infrastructure** from scratch.
-> Shipping [**OmniHub**](https://delgadologic.tech/omnihub) (`v1.0.0`), [**LogicFlow**](https://delgadologic.tech/logicflow) (`v1.0.0`), and [**Aeon Browser**](https://browseaeon.com) (`v0.23.0` Developer Preview) — verified releases, Ed25519 keys, WinGet manifests & 55-tool MCP Registry schema at [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite).
+> Systems Engineer building **native Windows 10/11 (`x64` & `ARM64`) software**, **privacy-hardened AI browsing**, and **local MCP infrastructure** from scratch.
+> Shipping [**OmniHub**](https://delgadologic.tech/omnihub) (`v1.1.0`), [**LogicFlow**](https://delgadologic.tech/logicflow) (`v1.1.0`), and [**Aeon Browser**](https://browseaeon.com) (`v0.25.0`) — interactive browser sandboxes at [**`delgadologic.tech/sandbox`**](https://delgadologic.tech/sandbox), zero-upload WebCrypto Ed25519 binary verifier at [**`audit.delgadologic.tech`**](https://audit.delgadologic.tech), 15 deep-dive engineering guides at [**`docs.delgadologic.tech`**](https://docs.delgadologic.tech), and WinGet + 57-tool MCP Registry manifests at [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite).
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&width=640&lines=Windows+Platform+Engineer+%7C+.NET+10+LTS%2C+C%23+%26+C%2B%2B;Native+Win32%2FDWM+Browser+%26+Rust+Smart+SOCKS5+Router;Local+GGUF+AI+%26+55-Tool+Unified+MCP+Infrastructure;Open+to+remote+engineering+roles+%26+consulting)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&width=640&lines=Windows+Platform+Engineer+%7C+.NET+10+LTS%2C+C%23+%26+C%2B%2B20;Native+x64+%26+ARM64+Win32%2FDWM+Browser+%2B+Rust+Router;Local+GGUF+AI+%26+57-Tool+Unified+MCP+Infrastructure;Open+to+remote+engineering+roles+%26+consulting)](https://git.io/typing-svg)
 
 ---
 
 ## :hammer_and_wrench: What I've Built
 
-### :zap: [OmniHub](https://delgadologic.tech/omnihub) — Unified Desktop Command Center & AI Model Vault (`v1.0.0`)
-> **C# · WPF-UI · .NET 10.0 LTS · Named Pipes · NTFS Hard Links (`win-x64`)**
+### :zap: [OmniHub](https://delgadologic.tech/omnihub) — Unified Desktop Command Center, Quick-Launcher HUD & AI Vault (`v1.1.0`)
+> **C# · WPF-UI · .NET 10.0 LTS · 64 KiB Named Pipes · Zero-UAC HKCU Shell Verbs · NTFS Hard Links (`win-x64` & `win-arm64`)**
 
-Free-forever (`$0`) unified desktop hub orchestrating LogicFlow and Aeon Browser:
-- **`Alt+Space` Universal Launcher** — Instant Win32 hotkey across local apps, files, 16+ allowlisted `lf.exe` diagnostics, live Aeon Browser tabs, and `@ai` local copilot inference (`OmniBroker` `:38145`)
-- **Shared GGUF AI Model Vault** — Hardware-aware 1-click model downloads (`Gemma 4 E2B/E4B`, `Qwen3-4B`, `bge-small-en-v1.5`) deduplicated across apps via Win32 `CreateHardLinkW`
-- **Unified 55-Tool Local MCP Hub** — 1-click configuration for Claude Desktop, Cursor, VS Code, Antigravity & Windows 11 `odr.exe` Agent Registry, plus Ed25519 + SHA-256 verified updates
+Free-forever (`$0.00`) unified desktop control plane orchestrating LogicFlow (`v1.1.0`) and Aeon Browser (`v0.25.0`):
+- **Global `Ctrl+Alt+Space` Quick-Launcher HUD & `Alt+Space` Command Bar** — Frameless `#060A14` Spotlight/Raycast-style HUD (`DWMWCP_ROUND`) executing live cross-suite RAM optimization, Sentinel file audits, HyperStore `.lfc` packing, Aeon Reader Mode handoffs, Single/Fleet HTML reports, and `@ai` local inference (`OmniBroker` `127.0.0.1:38145`)
+- **Zero-UAC `HKCU\Software\Classes` Explorer Context-Menu Verbs** — Per-user right-click actions (*"Deep-Audit with LogicFlow Sentinel"*, *"Pack Folder to HyperStore .lfc Archive"*, *"Summarize in Aeon Local AI"*) with canonical path/reparse-point safety and 1-click clean removal
+- **Shared GGUF AI Vault & 57-Tool Unified Local MCP Hub** — Hardware-aware 1-click model downloads (`Gemma 4 E2B/E4B`, `Qwen3-4B`, `bge-small-en-v1.5`) deduplicated via Win32 `CreateHardLinkW`, 1-click MCP setup for Claude Desktop, Cursor, Windsurf, VS Code, Antigravity & Windows 11 `odr.exe`, and Ed25519 + SHA-256 updates
 
-[![OmniHub](https://img.shields.io/badge/OmniHub_v1.0.0-$0_Forever_%7C_.NET_10_LTS-00c8ff?style=for-the-badge&logo=dotnet&logoColor=white)](https://delgadologic.tech/omnihub)
-[![WinGet OmniHub](https://img.shields.io/badge/WinGet-DelgadoLogic.OmniHub-2563eb?style=for-the-badge&logo=windows-terminal&logoColor=white)](https://github.com/DelgadoLogic/delgadologic-suite/tree/main/winget/manifests/d/DelgadoLogic/OmniHub/1.0.0)
-
----
-
-### :rocket: [LogicFlow](https://delgadologic.tech/logicflow) — Windows Optimization, Storage & Security Suite (`v1.0.0`)
-> **C# · WPF · .NET 10.0 LTS · Windows Services · WMI · Firebase · GCP (`win-x64`)**
-
-Self-contained Windows 10/11 system suite (`LogicFlow.sln`: 16 libraries/apps + xUnit test suite):
-- **HyperStore (Storage Armor)** — `FastCDC` chunking, 256-bit `BLAKE3`, `MinHash`, Zstandard `.lfc` archives, and NTFS WOF Game Vault compression
-- **OmniLicense** — Offline dual **Ed25519 + RSA-2048** signatures bound to 4-component WMI hardware fingerprinting
-- **Sentinel & Lazarus** — 16-rule Defender ASR & Windows 11 Recall/Click-to-Do hardening, Registry Surgeon (`.reg` rollback), NTFS MFT & raw-sector carving
-- **Default-Off Telemetry & CLI** — `ConsentLevel.None` by default (`0` bytes sent) and scriptable `lf.exe` (`58` subcommands across `10` groups)
-
-[![LogicFlow](https://img.shields.io/badge/LogicFlow_v1.0.0-Free_$0_%7C_.NET_10_LTS-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://delgadologic.tech/logicflow)
-[![WinGet LogicFlow](https://img.shields.io/badge/WinGet-DelgadoLogic.LogicFlow-2563eb?style=for-the-badge&logo=windows-terminal&logoColor=white)](https://github.com/DelgadoLogic/delgadologic-suite/tree/main/winget/manifests/d/DelgadoLogic/LogicFlow/1.0.0)
+[![OmniHub](https://img.shields.io/badge/OmniHub_v1.1.0-$0_Forever_%7C_x64_%2B_ARM64-00c8ff?style=for-the-badge&logo=dotnet&logoColor=white)](https://delgadologic.tech/omnihub)
+[![WinGet OmniHub](https://img.shields.io/badge/WinGet-DelgadoLogic.OmniHub-2563eb?style=for-the-badge&logo=windows-terminal&logoColor=white)](https://github.com/DelgadoLogic/delgadologic-suite/tree/main/winget/manifests/d/DelgadoLogic/OmniHub/1.1.0)
 
 ---
 
-### :globe_with_meridians: [Aeon Browser](https://browseaeon.com) — Privacy-First AI-Native Browser (`v0.23.0`)
-> **C++17 · Win32/DWM API · WebView2 · CMake · Rust (`arti-client` / `rustls`) · Gemma 4**
+### :rocket: [LogicFlow](https://delgadologic.tech/logicflow) — Windows Hardening, Storage Deduplication, Fleet Reporting & Recovery Suite (`v1.1.0`)
+> **C# · WPF · .NET 10.0 LTS · FastCDC + BLAKE3 · WOF XPRESS16K · NTFS Forensics (`win-x64` & `win-arm64`)**
 
-Native Win32/DWM Obsidian browser engineered for privacy, censorship resilience, and local intelligence:
-- **128,000+ C++ Shields & Camoufox Stealth** — Non-blocking DoH CNAME uncloaking, per-site C++ allowlist, Canvas/WebGL/AudioContext fingerprint protection, and 0 Google background pings
-- **Rust AeonCE v2.0 Smart SOCKS5 (`aeon_router.dll`)** — User-mode ByeDPI TLS SNI splitting, direct-IP RFC 8484 DoH, embedded pure-Rust `arti-client` Tor + `.onion` v3, bundled Tor Project `snowflake-client` (`v2.15.5`) WebRTC bridge (China/Iran/GFW), and Custom SOCKS5 chaining
-- **On-Device AI & MV3 Extensions** — `Alt+T` Local AI Page Translation, Windows COM native spellcheck, Manifest V3 extensions, 1-click Chrome/Zen importer, Sentinel Download Shield, Game-Sync, and 49 WebMCP browser tools
+Self-contained Windows 10/11 system suite (`LogicFlow.sln` + headless `lf.exe --json` CLI) with `ConsentLevel.None` default-off telemetry:
+- **Generous-First Editions** — **Free (`$0` Forever, 0 telemetry)** unlocks all interactive personal maintenance; **Pro (`$14.99` 60-day launch promo / `$24.99` regular one-time · 3 Household PCs, `+$9.99` 5-PC Power bump)**; **Business 10-Pack (`LF-TEAM10`, `$79` launch / `$99` regular)**; and **Technician / MSP Portable (`LF-TECH`, `$149/yr`)** with 72-hour ephemeral non-HWID-consuming roaming USB tokens
+- **HyperStore `.lfc` Visual Archive Browser, Diff & Single-File Extractor** — >2.0 GB/s `FastCDC 2020` rolling Gear hash + SIMD `BLAKE3-256` + `MinHash` Zstandard archives with instant snapshot diffing (`lf archive diff`), single-file zip-slip-guarded extraction, and DirectStorage-safe (`dstorage.dll`) NTFS WOF `XPRESS16K` Game Vault compression
+- **Multi-PC Fleet Executive Aggregator & Client Certificates** — Aggregates `2..500` machine diagnostic JSON nodes (`lf report --fleet-dir`) into dark-obsidian + `@media print` HTML Executive Service Summaries alongside single-PC `Lazarus` SHA-256 recovery certificates
+- **Sentinel & Lazarus Forensics** — Windows 11 24H2/25H2 Recall & Click-to-Do GPO neutralizer, 16-rule Defender ASR hardener, Registry Surgeon (`.reg` rollback), and resident/non-resident NTFS `$MFT` + unbuffered `PhysicalDrive` sector carving
 
-[![Aeon Browser](https://img.shields.io/badge/Aeon_v0.23.0-browseaeon.com-7c3aed?style=for-the-badge&logo=cplusplus&logoColor=white)](https://browseaeon.com)
-[![Public Suite](https://img.shields.io/badge/Releases_%26_Checksums-DelgadoLogic%2Fdelgadologic--suite-00e676?style=for-the-badge&logo=github&logoColor=black)](https://github.com/DelgadoLogic/delgadologic-suite)
+[![LogicFlow](https://img.shields.io/badge/LogicFlow_v1.1.0-Free_$0_%7C_x64_%2B_ARM64-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://delgadologic.tech/logicflow)
+[![WinGet LogicFlow](https://img.shields.io/badge/WinGet-DelgadoLogic.LogicFlow-2563eb?style=for-the-badge&logo=windows-terminal&logoColor=white)](https://github.com/DelgadoLogic/delgadologic-suite/tree/main/winget/manifests/d/DelgadoLogic/LogicFlow/1.1.0)
+
+---
+
+### :globe_with_meridians: [Aeon Browser](https://browseaeon.com) — Native `x64` + `ARM64` Privacy & AI-Native Browser (`v0.25.0`)
+> **C++20 · Win32/DWM API · WebView2 · CMake · Rust (`arti-client` / `rustls` · `x64` + `aarch64`) · `@delgadologic/aeon-mcp v0.25.0`**
+
+Native Win32/DWM Obsidian browser (`$0` Forever core browser + unlimited local GGUF AI; optional `Aeon Pro` waitlist `$4.99/mo` or `$39.99/yr` for 5 devices, Launching in 2027) now compiled natively for both **x64 and Windows 11 ARM64 (`0xAA64` Copilot+ PCs)**:
+- **Side-by-Side Split-View (`Ctrl+Shift+S`), Workspace Tab Groups & Vertical Tabs (`Ctrl+Shift+V`)** — Dual-WebView2 side-by-side panes with active focus ring and privileged-route isolation, color-coded Workspace Tab Groups (`Work`, `Research`, `Sovereign`, custom), and `Alt+R` Closed-Shadow-DOM Obsidian Reader Mode with 0-cloud Local AI TL;DR
+- **128,500+ C++ Shields & Rust AeonCE v2.0 Router (`aeon_router.dll` `x64` + `ARM64`)** — Non-blocking DoH CNAME uncloaking, Camoufox stealth, user-mode ByeDPI TLS SNI splitting, embedded pure-Rust `arti-client` Tor + `.onion` v3, and bundled native `x64`/`ARM64` `snowflake-client.exe` (`v2.15.5`) WebRTC censorship bridge
+- **4-Layer WebMCP Prompt-Injection Firewall (`@delgadologic/aeon-mcp v0.25.0`)** — 57 local MCP tools (including `aeon_split_view` & `aeon_workspace_group`) protected by invisible Unicode/CSS DOM trap pruning, CSPRNG-nonced `<UNTRUSTED_WEB_CONTENT>` fences, full IPv4/IPv6/IMDS/DNS-rebinding SSRF blocking, and `INJECTION_GATE` human approval enforcement
+
+[![Aeon Browser](https://img.shields.io/badge/Aeon_v0.25.0-x64_%2B_ARM64_%7C_browseaeon.com-7c3aed?style=for-the-badge&logo=cplusplus&logoColor=white)](https://browseaeon.com)
+[![Try Live Sandboxes](https://img.shields.io/badge/Interactive_Sandboxes-delgadologic.tech%2Fsandbox-f59e0b?style=for-the-badge&logo=fireship&logoColor=black)](https://delgadologic.tech/sandbox)
+[![Zero-Upload Verifier](https://img.shields.io/badge/WebCrypto_Ed25519_Verifier-audit.delgadologic.tech-00e676?style=for-the-badge&logo=letsencrypt&logoColor=black)](https://audit.delgadologic.tech)
 
 ---
 
@@ -78,8 +79,9 @@ Native Win32/DWM Obsidian browser engineered for privacy, censorship resilience,
 **Languages**
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C++20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -88,7 +90,7 @@ Native Win32/DWM Obsidian browser engineered for privacy, censorship resilience,
 
 ![.NET 10 LTS](https://img.shields.io/badge/.NET_10_LTS-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=windows&logoColor=white)
-![Win32 API](https://img.shields.io/badge/Win32_API-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Win32 API](https://img.shields.io/badge/Win32_&_ARM64-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 
 **Cloud & DevOps**
@@ -113,15 +115,15 @@ Native Win32/DWM Obsidian browser engineered for privacy, censorship resilience,
 
 ## :handshake: Available for Remote Work
 
-I am actively open to **remote roles** — contract, freelance, or full-time. I work independently and ship production software end-to-end.
+I am actively open to **remote roles** — contract, freelance, or full-time. I work independently and ship production software end-to-end (bilingual English & Español).
 
 | I Can Help With | Skills |
 |---|---|
-| Windows Desktop App Development | C#, WPF, .NET 10.0 LTS, C++17, Win32/DWM API |
+| Windows Desktop App Development (`x64` & `ARM64`) | C#, WPF, .NET 10.0 LTS, C++20, Win32/DWM API |
 | Systems, Networking & Security Engineering | Rust (`tokio` / `rustls` / `arti`), WMI, Windows Services, Ed25519/DPAPI |
-| Local AI & Agentic Tooling | `llama.cpp` GGUF orchestration, Model Context Protocol (MCP), RAG |
-| Cloud Infrastructure & Backend APIs | GCP, Firebase Hosting & Functions (Node 22), Docker, GitHub Actions |
-| Build Pipelines & Packaging | PowerShell, CMake, Cargo, LZMS Offline Installers, MSIX, WinGet |
+| Local AI & Agentic Tooling | `llama.cpp` GGUF orchestration, Model Context Protocol (MCP), Prompt-Guard |
+| Cloud Infrastructure & Backend APIs | GCP, Firebase Hosting & Functions (Node 22), Polar.sh/PayPal MoR, Docker |
+| Build Pipelines & Packaging | PowerShell, CMake, Cargo, LZMS Offline Installers, MSIX, WinGet `1.12.0` |
 
 :speech_balloon: **I respond within 24 hours.**
 
@@ -132,5 +134,6 @@ I am actively open to **remote roles** — contract, freelance, or full-time. I 
 ---
 
 <p align="center">
-  <i>"I don't just write code — I engineer systems that keep running when everything else breaks."</i>
+  <i>"I don't just write code — I engineer systems that keep running when everything else breaks."</i><br/>
+  <sub>Delgado Creative Enterprises LLC d/b/a DelgadoLogic · 6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125 · Governing Law: District of Columbia · Minimum User Age: 18+</sub>
 </p>
